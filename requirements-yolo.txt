@@ -1,0 +1,8 @@
+# Устанавливать в отдельное окружение с Python, поддерживаемым PyTorch.
+# Сначала установить CUDA-сборку torch/torchvision по https://pytorch.org/get-started/locally/
+ultralytics
+opencv-python
+numpy
+pywin32
+windows-capture==2.0.1
+PyQt6

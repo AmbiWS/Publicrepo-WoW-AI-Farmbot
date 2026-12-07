@@ -1,0 +1,28 @@
+# Python environments and generated caches
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local IDE settings
+.idea/
+.vscode/
+
+# Local screenshots, annotations and prepared dataset snapshots
+datasets/
+/codex/
+
+# Training logs, plots, caches and intermediate checkpoints
+runs/
+
+# Current bot state (generated locally)
+runtime/
+
+# Downloaded base weights; trained models in models/ are versioned
+models/pretrained/
